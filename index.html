@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine 💖</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #fff;
+  margin-top: 100px;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+.name {
+  background: #3b82f6;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+}
+
+#yes {
+  background: #22c55e;
+  color: white;
+}
+
+#no {
+  background: #ef4444;
+  color: white;
+  position: absolute;
+}
+
+#msg {
+  font-size: 24px;
+  margin-top: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>
+<span class="name">Isha</span> will you be my valentine?
+</h1>
+
+<button id="yes" onclick="yesClick()">YES 💖</button>
+<button id="no" onclick="moveNo()" ontouchstart="moveNo() onmouseover="moveNo()">NO 😭</button>
+
+<div id="msg"></div>
+
+<script>
+function yesClick() {
+  document.getElementById("msg").innerHTML = "YAY! 🎉❤️";
+}
+
+function moveNo() {
+  let x = Math.random() * window.innerWidth;
+  let y = Math.random() * window.innerHeight;
+  document.getElementById("no").style.left = x + "px";
+  document.getElementById("no").style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
